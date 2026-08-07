@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <g fill="none" stroke="#B8892E" stroke-width="0.75" opacity="0.35">
+    <!-- 8-point star (khatam) motif built from two overlapping squares -->
+    <rect x="30" y="30" width="60" height="60" transform="rotate(45 60 60)" />
+    <rect x="30" y="30" width="60" height="60" />
+    <circle cx="60" cy="60" r="42.5" />
+  </g>
+</svg>
